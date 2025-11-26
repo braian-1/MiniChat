@@ -1,0 +1,247 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.ConsoleApp/ChatBotDDD.ConsoleApp.csproj": {}
+  },
+  "projects": {
+    "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Application/ChatBotDDD.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Application/ChatBotDDD.Application.csproj",
+        "projectName": "ChatBotDDD.Application",
+        "projectPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Application/ChatBotDDD.Application.csproj",
+        "packagesPath": "/home/c-sharp/.nuget/packages/",
+        "outputPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/c-sharp/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Domain/ChatBotDDD.Domain.csproj": {
+                "projectPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Domain/ChatBotDDD.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "OpenAI": {
+              "target": "Package",
+              "version": "[2.7.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.ConsoleApp/ChatBotDDD.ConsoleApp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.ConsoleApp/ChatBotDDD.ConsoleApp.csproj",
+        "projectName": "ChatBotDDD.ConsoleApp",
+        "projectPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.ConsoleApp/ChatBotDDD.ConsoleApp.csproj",
+        "packagesPath": "/home/c-sharp/.nuget/packages/",
+        "outputPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.ConsoleApp/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/c-sharp/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Application/ChatBotDDD.Application.csproj": {
+                "projectPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Application/ChatBotDDD.Application.csproj"
+              },
+              "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Infrastructure/ChatBotDDD.Infrastructure.csproj": {
+                "projectPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Infrastructure/ChatBotDDD.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Domain/ChatBotDDD.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Domain/ChatBotDDD.Domain.csproj",
+        "projectName": "ChatBotDDD.Domain",
+        "projectPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Domain/ChatBotDDD.Domain.csproj",
+        "packagesPath": "/home/c-sharp/.nuget/packages/",
+        "outputPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/c-sharp/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Infrastructure/ChatBotDDD.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Infrastructure/ChatBotDDD.Infrastructure.csproj",
+        "projectName": "ChatBotDDD.Infrastructure",
+        "projectPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Infrastructure/ChatBotDDD.Infrastructure.csproj",
+        "packagesPath": "/home/c-sharp/.nuget/packages/",
+        "outputPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/c-sharp/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Domain/ChatBotDDD.Domain.csproj": {
+                "projectPath": "/home/c-sharp/Vídeos/MiniChat/ChatBotDDD.Domain/ChatBotDDD.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "System.Net.Http.Json": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

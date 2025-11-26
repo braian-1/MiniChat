@@ -1,0 +1,15 @@
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/bin/Debug/net8.0/ChatBotDDD.Infrastructure.deps.json
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/bin/Debug/net8.0/ChatBotDDD.Infrastructure.dll
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/bin/Debug/net8.0/ChatBotDDD.Infrastructure.pdb
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/bin/Debug/net8.0/ChatBotDDD.Domain.dll
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/bin/Debug/net8.0/ChatBotDDD.Domain.pdb
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/obj/Debug/net8.0/ChatBotDDD.Infrastructure.csproj.AssemblyReference.cache
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/obj/Debug/net8.0/ChatBotDDD.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/obj/Debug/net8.0/ChatBotDDD.Infrastructure.AssemblyInfoInputs.cache
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/obj/Debug/net8.0/ChatBotDDD.Infrastructure.AssemblyInfo.cs
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/obj/Debug/net8.0/ChatBotDDD.Infrastructure.csproj.CoreCompileInputs.cache
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/obj/Debug/net8.0/ChatBotDDD.Infrastructure.csproj.CopyComplete
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/obj/Debug/net8.0/ChatBotDDD.Infrastructure.dll
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/obj/Debug/net8.0/refint/ChatBotDDD.Infrastructure.dll
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/obj/Debug/net8.0/ChatBotDDD.Infrastructure.pdb
+/home/c-sharp/Documentos/ChatBotDDD.Infrastructure/obj/Debug/net8.0/ref/ChatBotDDD.Infrastructure.dll
